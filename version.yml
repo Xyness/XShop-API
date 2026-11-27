@@ -1,0 +1,14 @@
+# Version
+version: 1.0
+
+# Update date
+date: 27/11/2026
+
+# Update notes
+update-notes:
+- "First release"
+- "Shops in YAML files, editable from the dashboard in a grid with the real item icons"
+- "Dynamic prices, stock, per-player limits and a rotating daily shop, shared across a network"
+- "/xshop audit finds the craft and resell loops that would print money"
+- "Imports from ShopGUI+, EconomyShopGUI and the worth.yml of Essentials"
+- "Needs XCore 2.1"
